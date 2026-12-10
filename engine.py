@@ -4,6 +4,9 @@ import re
 STORAGE = Path("databases")
 STORAGE.mkdir(exist_ok=True)
 
+file = Path("databases/hospital/database.json")
+file.touch(exist_ok=True)
+
 def create_database(name):
     database = STORAGE / name
 
