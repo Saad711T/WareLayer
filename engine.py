@@ -6,7 +6,7 @@ STORAGE.mkdir(exist_ok=True)
 
 file = Path("databases/hospital/database.json")
 file.touch(exist_ok=True)
-file.write_text("{Header of DB}")
+file.write_text("{}")
 
 def create_database(name):
     database = STORAGE / name
